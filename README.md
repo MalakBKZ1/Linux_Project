@@ -6,11 +6,11 @@
 
 J'ai réalisé les 3 TP Linux sur le dataset Breast Cancer Wisconsin :
 
-| TP | Sujet | Dossier |
+| TP | Sujet | Fichier |
 |----|-------|---------|
-| TP 1 | Nettoyage et préparation d'un jeu de données (bash / awk) | `TP1_Nettoyage/` |
-| TP 2 | Création et exécution d'un programme Python sous Linux (ACP) | `TP2_ACP/` |
-| TP 3 | ACP et classification K-Means | `TP3_Classification/` |
+| TP 1 | Nettoyage et préparation du jeu de données (bash / awk) | `Nettoyage_du_dataset.ipynb` |
+| TP 2 | Création et exécution d'un programme Python sous Linux (ACP) | `Création_et_exécution_d’un_programme_Python_sous_Linux.ipynb` |
+| TP 3 | ACP et classification K-Means (partie 2) | `TP_Linux_Classification.ipynb` |
 
 ## 🔬 Mini-application 
 
